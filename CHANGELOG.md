@@ -4,7 +4,6 @@ This file is used to list changes made in each version of the bot-trainer cookbo
 
 ## [0.1.11](https://github.com/sous-chefs/bot-trainer/compare/v0.1.10...v0.1.11) (2026-12-21)
 
-
 ### Bug Fixes
 
 * **release:** use cookbook package naming and correct the previous release tag ([1ee3d02](https://github.com/sous-chefs/bot-trainer/commit/1ee3d02e361eafb344f561cda28760ee1eaa4994))
