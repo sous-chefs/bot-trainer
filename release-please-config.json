@@ -1,7 +1,7 @@
 {
   "packages": {
     ".": {
-      "component": "bot-trainer",
+      "package-name": "bot-trainer",
       "changelog-path": "CHANGELOG.md",
       "release-type": "ruby",
       "bump-minor-pre-major": true,
